@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Cultophia</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- musique lofi -->
+  <audio id="lofi" loop>
+    <source src="lofi.mp3" type="audio/mpeg">
+  </audio>
+
+  <header>
+    <h1>Cultophia</h1>
+    <p class="subtitle">La culture pour penser l’humain</p>
+
+    <nav>
+      <a href="#">Accueil</a>
+      <a href="#">Textes</a>
+      <a href="#">À propos</a>
+    </nav>
+  </header>
+
+  <main>
+    <p class="intro">
+      Cultophia explore les questions humaines contemporaines  
+      à travers les œuvres culturelles.
+    </p>
+
+    <button id="music-btn">🎧 lancer la musique</button>
+  </main>
+
+  <script>
+    const audio = document.getElementById("lofi");
+    const btn = document.getElementById("music-btn");
+
+    btn.addEventListener("click", () => {
+      audio.play();
+      btn.textContent = "🎶 musique en cours";
+    });
+  </script>
+
+</body>
+</html>
